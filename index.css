@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+}
+p {
+    font-size: 100px;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration-color: red;
+    text-decoration: underline;
+}
+h1 {
+    font-size: 80px;
+    text-align: left;
+    margin-top: 20px;
+    text-decoration-color: red;
+}
+h2 {
+    font-size: 60px;
+    text-align: right;
+    margin-top: 20px;
+    text-decoration-color: red;
+}
+h3 {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration-color: red;
+}
