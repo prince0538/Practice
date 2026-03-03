@@ -5,6 +5,7 @@
     color: white;
 }
 p {
+    color: blue;
     font-size: 100px;
     text-align: center;
     margin-top: 20px;
@@ -12,19 +13,29 @@ p {
     text-decoration: underline;
 }
 h1 {
+    color: green;
     font-size: 80px;
     text-align: left;
     margin-top: 20px;
     text-decoration-color: red;
 }
 h2 {
+    color: yellow;
     font-size: 60px;
     text-align: right;
     margin-top: 20px;
     text-decoration-color: red;
 }
 h3 {
-    font-size: 40px;
+    color: orange;
+    font-size: 70px;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration-color: red;
+}
+strong {
+    color: purple;
+    font-size: 100px;
     text-align: center;
     margin-top: 20px;
     text-decoration-color: red;
